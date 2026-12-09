@@ -35,22 +35,22 @@ Total: **1,690** lines of code across **13** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,217 · **Forks**: 67 · **Open issues**: 37 · **Contributors**: 6
+- **Stars**: 2,216 · **Forks**: 67 · **Open issues**: 37 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 20 · **Open PRs**: 4 · **Closed issues**: 23 · **Open issues**: 14 · **Commits**: 131
+- **Releases**: 2 · **Merged PRs**: 20 · **Open PRs**: 5 · **Closed issues**: 23 · **Open issues**: 14 · **Commits**: 131
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 30d | 2026-11-09 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 2 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 0 | 0 | 2 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for nap lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:10:34Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:49:56Z._
